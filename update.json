@@ -1,0 +1,8 @@
+{
+  "packageName": "it.surfmeteo.shitstorm",
+  "versionCode": 6,
+  "versionName": "0.6",
+  "url": "https://github.com/ar3ar/Shitstorm-releases/releases/download/v0.6/SHITSTORM-0.6.apk",
+  "sha256": "c739db06f8e0d3a00c4c93dce0348e6e262ffb30b759eb5215882797bd4b67f8",
+  "changelog": "Controllo aggiornamenti all’apertura, giornaliero e manuale. Download verificato e installazione con consenso Android. Notifiche INGV da magnitudo 4,0 inclusa, con eventi minori consultabili. Colori e descrizioni per flare, Kp previsto e criticità DPC. Grigio per dati mancanti o datati."
+}
